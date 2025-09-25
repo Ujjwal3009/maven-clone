@@ -1,0 +1,13 @@
+# mclone.yml
+
+group-id: org.example
+artifact-id: my-mclone-app
+version: 1.0.0 # Use a proper version
+build-directory: target
+source-directory: src/main/java
+
+dependencies:
+  - group-id: com.google.guava
+    artifact-id: guava
+    version: 33.5.0
+    classifier: jre
