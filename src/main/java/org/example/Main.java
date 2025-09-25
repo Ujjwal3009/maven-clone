@@ -50,7 +50,7 @@ public class Main {
                 break;
             case "package":
                 System.out.println("--- mclone started: package ---");
-                executePackage(config); // <--- ADD THIS LINE
+                executePackage(config);
                 System.out.println("--- mclone finished: package ---");
                 break;
             default:
